@@ -1,0 +1,7 @@
+/* MyButton */
+.my-button {
+  background: rebeccapurple;
+  color: white;
+  border: 1px solid black;
+  border-radius: 1em;
+}
